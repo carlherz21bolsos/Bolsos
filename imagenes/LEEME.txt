@@ -1,0 +1,11 @@
+Pon aquí las fotos de tus bolsos.
+
+1. Copia la foto en esta carpeta, por ejemplo:  tote-negro.jpg
+2. Abre productos.js y en el bolso que quieras escribe:
+       imagen: "imagenes/tote-negro.jpg",
+
+Consejos:
+- Usa nombres sin espacios ni tildes (tote-negro.jpg, no "Tote Negro.JPG").
+- Mayúsculas y minúsculas importan: "Foto.jpg" y "foto.jpg" no son lo mismo en Vercel.
+- Tamaño ideal: vertical, 1000 x 1250 px, en .jpg o .webp, de menos de 300 KB.
+- Para la portada usa una foto horizontal de unos 2000 px de ancho.
