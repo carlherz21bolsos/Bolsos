@@ -10,7 +10,7 @@ const TIENDA = {
 
   // Tu WhatsApp con código de país, SIN +, espacios ni guiones.
   // Ejemplo Colombia: "573001234567"  ·  México: "5215512345678"
-  whatsapp: "573001234567",
+  whatsapp: "3013702181",
 
   // Mensaje que se envía al pulsar los botones generales de WhatsApp
   mensajeGeneral: "Hola, quiero más información sobre sus bolsos.",
