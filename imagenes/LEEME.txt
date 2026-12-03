@@ -2,7 +2,11 @@ Pon aquí las fotos de tus bolsos.
 
 1. Copia la foto en esta carpeta, por ejemplo:  tote-negro.jpg
 2. Abre productos.js y en el bolso que quieras escribe:
-       imagen: "imagenes/tote-negro.jpg",
+       imagenes: [
+         "imagenes/tote-negro.jpg",
+         "imagenes/tote-negro-2.jpg",
+       ],
+   (con 2 o más fotos el producto se vuelve un carrusel)
 
 Consejos:
 - Usa nombres sin espacios ni tildes (tote-negro.jpg, no "Tote Negro.JPG").

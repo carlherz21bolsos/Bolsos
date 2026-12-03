@@ -30,7 +30,7 @@ Escribe tu número con el código de país, sin `+`, sin espacios y sin guiones.
 
 ## 2. Agregar un bolso nuevo
 
-1. Copia tu foto a la carpeta `imagenes/`, por ejemplo `imagenes/tote-negro.jpg`.
+1. Copia tus fotos a la carpeta `imagenes/`, por ejemplo `imagenes/tote-negro-1.jpg` y `imagenes/tote-negro-2.jpg`.
 2. Abre `productos.js`, copia uno de los bloques y pégalo dentro de la lista:
 
 ```js
@@ -38,7 +38,11 @@ Escribe tu número con el código de país, sin `+`, sin espacios y sin guiones.
     nombre: "Tote Negro",
     categoria: "Tote",
     precio: "$ 280.000",
-    imagen: "imagenes/tote-negro.jpg",
+    imagenes: [
+      "imagenes/tote-negro-1.jpg",
+      "imagenes/tote-negro-2.jpg",
+      "imagenes/tote-negro-3.jpg",
+    ],
     etiqueta: "Nuevo",      // opcional
   },
 ```
@@ -46,9 +50,10 @@ Escribe tu número con el código de país, sin `+`, sin espacios y sin guiones.
 Listo. El bolso aparece en el catálogo. Su botón "Consultar" abre WhatsApp con el mensaje
 *"Hola, me interesa el bolso Tote Negro ($ 280.000). ¿Está disponible?"*
 
+**Carrusel de fotos:** si pones 2 o más fotos en `imagenes`, aparecen solas las flechas, el contador (`1 / 3`) y las barritas. Se pasa de foto con las flechas, con un clic en la imagen o deslizando con el dedo en el celular. Con una sola foto se ve fija. La primera de la lista es la que se ve al cargar.
+
 **Campos opcionales**
 - `etiqueta: "Top ventas"`: muestra una cinta pequeña sobre la foto.
-- `imagen2: "imagenes/tote-negro-2.jpg"`: muestra una segunda foto al pasar el mouse.
 - `agotado: true`: marca el bolso como agotado. El botón cambia a "Avisarme".
 
 **Categorías:** los filtros del catálogo se crean solos. Si escribes `categoria: "Mochila"`, aparece un filtro "Mochila" automáticamente.
@@ -62,7 +67,7 @@ Listo. El bolso aparece en el catálogo. Su botón "Consultar" abre WhatsApp con
 ## 3. Cambiar una imagen
 
 1. Copia la nueva foto a `imagenes/`.
-2. En `productos.js` cambia la línea `imagen: "..."` por `imagen: "imagenes/nombre-de-tu-foto.jpg"`.
+2. En `productos.js`, dentro de la lista `imagenes: [ ... ]` del bolso, cambia el link por `"imagenes/nombre-de-tu-foto.jpg"`. Para agregar más fotos, añade más líneas, cada una con su coma.
 
 Para la portada o el fondo de contacto, cambia `imagenPortada` o `imagenContacto` en `configuracion.js`.
 
