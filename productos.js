@@ -31,7 +31,7 @@
 const PRODUCTOS = [
   {
     nombre: "Tote Tressé",
-    categoria: "Tote",
+    categoria: "Tote_bag",
     precio: "$ 320.000",
     imagenes: [
       "https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?w=900&q=80&auto=format&fit=crop",
