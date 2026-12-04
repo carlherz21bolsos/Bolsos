@@ -30,109 +30,105 @@
 
 const PRODUCTOS = [
   {
-    nombre: "Tote Tressé",
-    categoria: "Tote_bag",
-    precio: "$ 320.000",
+    nombre: "Energy L",
+    categoria: "Bolso",
+    precio: "$ 155.000",
     imagenes: [
-      "https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?w=900&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1624687943971-e86af76d57de?w=900&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?w=900&q=80&auto=format&fit=crop",
-    ],
-    etiqueta: "Nuevo",
-  },
-  {
-    nombre: "Bandolera Caramel",
-    categoria: "Bandolera",
-    precio: "$ 240.000",
-    imagenes: [
-      "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?w=900&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?w=900&q=80&auto=format&fit=crop",
+      "imagenes/EnergyL.jpeg",
     ],
   },
-  {
-    nombre: "Rouge de Mano",
-    categoria: "De mano",
-    precio: "$ 290.000",
+
+ {
+    nombre: "Energy M",
+    categoria: "Bolso",
+    precio: "$ 140.000",
     imagenes: [
-      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=900&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1682745230951-8a5aa9a474a0?w=900&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=900&q=80&auto=format&fit=crop",
+      "imagenes/EnergyL.jpeg",
+     
     ],
-    etiqueta: "Top ventas",
   },
-  {
-    nombre: "Mini Bordeaux",
+{
+    nombre: "Plegable L",
+    categoria: "Bolso",
+    precio: "$ 135.000",
+    imagenes: [
+      "imagenes/PlegableL.jpeg",
+      "imagenes/PlegableL2.jpeg",
+      
+    ],
+  },
+{
+    nombre: "Plegable M",
+    categoria: "Bolso",
+    precio: "$ 125.000",
+    imagenes: [
+      "imagenes/PlegableM.jpeg",
+      "imagenes/PlegableM2.jpeg",
+     
+    ],
+  },
+
+{
+    nombre: "Plegable S",
+    categoria: "Bolso",
+    precio: "$ 115.000",
+    imagenes: [
+      "imagenes/PlegableS.jpeg",
+      "imagenes/PlegableS2.jpeg",
+    
+    ],
+  },
+
+{
+    nombre: "Mini Única",
     categoria: "Mini",
-    precio: "$ 190.000",
+    precio: "$ 130.000",
     imagenes: [
-      "https://images.unsplash.com/photo-1575032617751-6ddec2089882?w=900&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?w=900&q=80&auto=format&fit=crop",
+      "imagenes/mini.jpeg",
+      "imagenes/Mini2.jpeg",
+      "imagenes/miniunicolor.jpeg",
+      "imagenes/MiniDimensiones.jpeg",
     ],
   },
-  {
-    nombre: "Blanc Classique",
-    categoria: "De mano",
-    precio: "$ 310.000",
+{
+    nombre: "Morral Único",
+    categoria: "Morral",
+    precio: "$ 140.000",
     imagenes: [
-      "https://images.unsplash.com/photo-1682745230951-8a5aa9a474a0?w=900&q=80&auto=format&fit=crop",
+      "imagenes/Morral.jpeg",
+      "imagenes/Morral2.jpeg",
+     
     ],
   },
-  {
-    nombre: "Bandolera Azur",
-    categoria: "Bandolera",
-    precio: "$ 250.000",
+{
+    nombre: "Club L",
+    categoria: "Bolso",
+    precio: "$ 145.000",
     imagenes: [
-      "https://images.unsplash.com/photo-1575202332411-b01fe9ace7a8?w=900&q=80&auto=format&fit=crop",
-    ],
-    etiqueta: "Nuevo",
-  },
-  {
-    nombre: "Tote Cognac",
-    categoria: "Tote",
-    precio: "$ 280.000",
-    imagenes: [
-      "https://images.unsplash.com/photo-1624687943971-e86af76d57de?w=900&q=80&auto=format&fit=crop",
+      "imagenes/ClubL.jpeg",
+       "imagenes/ClubL2.jpeg",
+     
     ],
   },
-  {
-    nombre: "Clutch Nuit",
-    categoria: "Clutch",
-    precio: "$ 170.000",
+
+{
+    nombre: "Club M",
+    categoria: "Bolso",
+    precio: "$ 135.000",
     imagenes: [
-      "https://images.unsplash.com/photo-1758542988969-39a10168b2ce?w=900&q=80&auto=format&fit=crop",
+      "imagenes/ClubM.jpeg",
+      "imagenes/ClubM2.jpeg",
+      
     ],
   },
-  {
-    nombre: "Émeraude",
-    categoria: "De mano",
-    precio: "$ 300.000",
+
+{
+    nombre: "Club S",
+    categoria: "Bolso",
+    precio: "$ 125.000",
     imagenes: [
-      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=900&q=80&auto=format&fit=crop",
+      "imagenes/ClubS.jpeg",
+      
     ],
-  },
-  {
-    nombre: "Mini Sable",
-    categoria: "Mini",
-    precio: "$ 185.000",
-    imagenes: [
-      "https://images.unsplash.com/photo-1523779105320-d1cd346ff52b?w=900&q=80&auto=format&fit=crop",
-    ],
-  },
-  {
-    nombre: "Satchel Gris Perla",
-    categoria: "Bandolera",
-    precio: "$ 270.000",
-    imagenes: [
-      "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?w=900&q=80&auto=format&fit=crop",
-    ],
-  },
-  {
-    nombre: "Bowling Noir",
-    categoria: "De mano",
-    precio: "$ 295.000",
-    imagenes: [
-      "https://images.unsplash.com/photo-1705909237050-7a7625b47fac?w=900&q=80&auto=format&fit=crop",
-    ],
-    agotado: true,
   },
 ];
