@@ -1,4 +1,4 @@
-# Pankuno: tienda de bolsos
+# BOLSOS: tienda de bolsos
 
 Página web estática y sencilla. Muestra un catálogo y cada producto tiene un botón que abre WhatsApp. No necesita instalar nada, no tiene base de datos y funciona gratis en Vercel.
 

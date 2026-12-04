@@ -6,7 +6,7 @@
 
 const TIENDA = {
   // Nombre que aparece en el logo y el pie de página
-  nombre: "PANKUNO",
+  nombre: "BOLSOS",
 
   // Tu WhatsApp con código de país, SIN +, espacios ni guiones.
   // Ejemplo Colombia: "573001234567"  ·  México: "5215512345678"
