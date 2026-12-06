@@ -1,4 +1,4 @@
-# BOLSOS: tienda de bolsos
+# KATTO & CO: tienda de bolsos
 
 Página web estática y sencilla. Muestra un catálogo y cada producto tiene un botón que abre WhatsApp. No necesita instalar nada, no tiene base de datos y funciona gratis en Vercel.
 
@@ -50,7 +50,7 @@ Escribe tu número con el código de país, sin `+`, sin espacios y sin guiones.
 Listo. El bolso aparece en el catálogo. Su botón "Consultar" abre WhatsApp con el mensaje
 *"Hola, me interesa el bolso Tote Negro ($ 280.000). ¿Está disponible?"*
 
-**Carrusel de fotos:** si pones 2 o más fotos en `imagenes`, aparecen solas las flechas, el contador (`1 / 3`) y las barritas. Se pasa de foto con las flechas, con un clic en la imagen o deslizando con el dedo en el celular. Con una sola foto se ve fija. La primera de la lista es la que se ve al cargar.
+**Carrusel de fotos:** si pones 2 o más fotos en `imagenes`, aparecen solas las flechas, el contador (`1 / 3`) y las barritas. Se pasa de foto con las flechas o deslizando con el dedo en el celular. Al hacer clic en una foto se abre en pantalla completa, con flechas, miniaturas y teclado (← → y Esc para cerrar). Con una sola foto se ve fija. La primera de la lista es la que se ve al cargar.
 
 **Campos opcionales**
 - `etiqueta: "Top ventas"`: muestra una cinta pequeña sobre la foto.

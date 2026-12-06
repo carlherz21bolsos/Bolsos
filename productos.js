@@ -34,7 +34,10 @@ const PRODUCTOS = [
     categoria: "Bolso",
     precio: "$ 155.000",
     imagenes: [
+      "imagenes/Energy4.jpeg",
       "imagenes/EnergyL.jpeg",
+      "imagenes/Energy2.jpeg",
+      "imagenes/Energy3.jpeg",
     ],
   },
 

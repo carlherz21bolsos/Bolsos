@@ -127,7 +127,8 @@
     const caja = e.target.closest(".card-img");
     if (!caja) return;
     if (e.target.closest(".car-prev")) moverCarrusel(caja, -1);
-    else if (e.target.closest(".car-next") || e.target.closest(".car")) moverCarrusel(caja, 1);
+    else if (e.target.closest(".car-next")) moverCarrusel(caja, 1);
+    else if (e.target.closest(".car")) abrirVisor(caja);
   });
 
   let toqueX = null;
@@ -142,6 +143,83 @@
     if (caja && Math.abs(dx) > 40) {
       moverCarrusel(caja, dx < 0 ? 1 : -1);
       e.preventDefault(); // evita que el deslizamiento cuente también como clic
+    }
+  });
+
+  // ---------- Visor de fotos en pantalla completa ----------
+  const visor = document.getElementById("visor");
+  const vImg = visor.querySelector(".lb-img");
+  const vNombre = visor.querySelector(".lb-name");
+  const vContador = visor.querySelector(".lb-count");
+  const vMiniaturas = visor.querySelector(".lb-thumbs");
+  let vFotos = [];
+  let vIndice = 0;
+  let vCajaOrigen = null;
+
+  function mostrarFotoVisor(i) {
+    vIndice = (i + vFotos.length) % vFotos.length;
+    vImg.classList.remove("lb-in");
+    void vImg.offsetWidth; // reinicia la animación de entrada
+    vImg.src = vFotos[vIndice];
+    vImg.alt = vNombre.textContent + " foto " + (vIndice + 1);
+    vImg.classList.add("lb-in");
+    vContador.textContent = vFotos.length > 1 ? vIndice + 1 + " / " + vFotos.length : "";
+    vMiniaturas.querySelectorAll("button").forEach((b, k) => b.classList.toggle("on", k === vIndice));
+  }
+
+  function abrirVisor(caja) {
+    const car = caja.querySelector(".car");
+    vFotos = [...car.querySelectorAll(".car-track img")].map((img) => img.getAttribute("src"));
+    if (!vFotos.length) return;
+    vCajaOrigen = caja;
+    vNombre.textContent = caja.closest(".card").querySelector(".card-name").textContent;
+    const varias = vFotos.length > 1;
+    visor.classList.toggle("lb-single", !varias);
+    vMiniaturas.innerHTML = varias
+      ? vFotos.map((src, k) => '<button type="button" aria-label="Ver foto ' + (k + 1) + '"><img src="' + escapar(src) + '" alt=""></button>').join("")
+      : "";
+    mostrarFotoVisor(Number(car.dataset.i) || 0);
+    visor.hidden = false;
+    requestAnimationFrame(() => visor.classList.add("open"));
+    document.body.style.overflow = "hidden";
+    visor.querySelector(".lb-close").focus({ preventScroll: true });
+  }
+
+  function cerrarVisor() {
+    visor.classList.remove("open");
+    document.body.style.overflow = "";
+    // deja el carrusel de la tarjeta en la misma foto que se estaba viendo
+    if (vCajaOrigen) {
+      const car = vCajaOrigen.querySelector(".car");
+      moverCarrusel(vCajaOrigen, vIndice - Number(car.dataset.i));
+    }
+    setTimeout(() => { if (!visor.classList.contains("open")) visor.hidden = true; }, 300);
+  }
+
+  visor.addEventListener("click", (e) => {
+    if (e.target.closest(".lb-prev")) mostrarFotoVisor(vIndice - 1);
+    else if (e.target.closest(".lb-next")) mostrarFotoVisor(vIndice + 1);
+    else if (e.target.closest(".lb-thumbs button")) {
+      mostrarFotoVisor([...vMiniaturas.children].indexOf(e.target.closest("button")));
+    } else if (e.target.closest(".lb-close") || !e.target.closest(".lb-img, .lb-thumbs, .lb-info")) cerrarVisor();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (visor.hidden) return;
+    if (e.key === "Escape") cerrarVisor();
+    else if (e.key === "ArrowLeft") mostrarFotoVisor(vIndice - 1);
+    else if (e.key === "ArrowRight") mostrarFotoVisor(vIndice + 1);
+  });
+
+  let visorX = null;
+  visor.addEventListener("touchstart", (e) => { visorX = e.touches[0].clientX; }, { passive: true });
+  visor.addEventListener("touchend", (e) => {
+    if (visorX === null) return;
+    const dx = e.changedTouches[0].clientX - visorX;
+    visorX = null;
+    if (Math.abs(dx) > 40 && vFotos.length > 1) {
+      mostrarFotoVisor(vIndice + (dx < 0 ? 1 : -1));
+      e.preventDefault();
     }
   });
 
