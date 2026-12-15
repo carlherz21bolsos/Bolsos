@@ -114,7 +114,8 @@ const PRODUCTOS = [
     ],
   },
 
-{
+ /*
+  {
     nombre: "Club M",
     categoria: "Bolso",
     precio: "$ 135.000",
@@ -124,6 +125,7 @@ const PRODUCTOS = [
       
     ],
   },
+  
 
 {
     nombre: "Club S",
@@ -134,4 +136,5 @@ const PRODUCTOS = [
       
     ],
   },
+  */
 ];
